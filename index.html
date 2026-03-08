@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afta — Portofolio</title>
+  <!-- Font dari Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <!-- File CSS Terpisah -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="#beranda" class="nav-logo">Welcome</a>
+
+    <ul class="nav-tautan">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#keahlian">Keahlian</a></li>
+      <li><a href="#portofolio">Portofolio</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+
+    <a href="#kontak" class="tombol-sewa">Hire Me</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Buka menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Menu Navigasi Mobile -->
+  <div class="nav-overlay" id="navOverlay">
+    <a href="#beranda"    onclick="tutupNav()">Beranda</a>
+    <a href="#tentang"    onclick="tutupNav()">Tentang</a>
+    <a href="#keahlian"   onclick="tutupNav()">Keahlian</a>
+    <a href="#portofolio" onclick="tutupNav()">Portofolio</a>
+    <a href="#kontak"     onclick="tutupNav()">Kontak</a>
+    <a href="#kontak" class="tombol-sewa" onclick="tutupNav()">Hire Me</a>
+  </div>
+
+
+  <section id="beranda">
+    <div class="hero-grid container">
+
+      <!-- Kolom Kiri: Teks -->
+      <div class="hero-kiri">
+        <div class="hero-sambutan">halo perkenalkan saya</div>
+
+        <h1 class="hero-nama">
+          Rezky afta syabi<br>
+        </h1>
+
+        <p class="hero-jabatan">Mahasiswa Sistem Informasi </p>
+
+        <p class="hero-bio">
+          Membangun jembatan antara dunia fisik dan digital melalui IoT, Embedded Systems, 
+          dan AI. Saat ini fokus mengembangkan sistem deteksi cerdas dan 
+          otomasi untuk memberikan dampak sosial yang nyata.
+        </p>
+
+        <div class="hero-tombol">
+          <a href="#portofolio" class="tombol-utama">
+            <span>🚀</span> Lihat Portofolio
+          </a>
+          <a href="#kontak" class="tombol-garis">
+            <span>💬</span> Hubungi Saya
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="tentang">
+    <div class="container tentang-grid">
+
+      <div class="tentang-foto-bungkus tampil">
+        <div class="tentang-foto">
+          <img src="foto.jpg" alt="Foto Profil" style="width:100%;height:100%;object-fit:cover;border-radius:20px;position:relative;z-index:1;">
+        </div>
+      </div>
+
+      <div class="tentang-teks tampil">
+        <div class="label-seksi">✦ Tentang Saya</div>
+        <h2 class="judul-seksi">Inovator Teknologi<br> Penggerak Dampak Sosial</h2>
+
+        <p>
+          Saya adalah mahasiswa Sistem Informasi yang berfokus pada pengembangan teknologi cerdas 
+          berbasis Artificial Intelligence dan Internet of Things (IoT). Saya mendedikasikan keahlian teknis saya 
+          untuk menciptakan solusi inklusif yang mampu menjawab tantangan nyata di masyarakat,
+          mulai dari alat bantu disabilitas hingga sistem deteksi kesehatan dini.
+        </p>
+        <p>
+          Latar belakang akademis saya memberikan fondasi kuat dalam basis data, analisis sistem,
+          dan rekayasa perangkat lunak — sementara proyek pribadi mendorong saya untuk mengeksplorasi
+          framework JavaScript modern, arsitektur cloud, dan prinsip UI/UX.
+        </p>
+
+        <div class="kutipan-highlight">
+          "Saya tidak hanya merancang sistem — saya membangun jembatan teknologi yang
+          memberdayakan manusia dan menghadirkan solusi masa depan yang lebih inklusif."
+        </div>
+
+        <div class="tentang-statistik">
+          <div class="kartu-statistik">
+            <div class="angka-statistik">20+</div>
+            <div class="label-statistik">Proyek Selesai</div>
+          </div>
+          <div class="kartu-statistik">
+            <div class="angka-statistik">3thn</div>
+            <div class="label-statistik">Pengalaman</div>
+          </div>
+          <div class="kartu-statistik">
+            <div class="angka-statistik">15+</div>
+            <div class="label-statistik">Klien Puas</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="keahlian">
+    <div class="container">
+
+      <div class="keahlian-header tampil">
+        <div class="label-seksi">✦ Teknologi</div>
+        <h2 class="judul-seksi">Keahlian &amp; Alat</h2>
+        <p class="subjudul-seksi">
+          Sekumpulan teknologi pilihan yang saya gunakan untuk membangun produk web modern dan skalabel.
+        </p>
+      </div>
+
+      <div class="grid-keahlian">
+        <div class="kartu-keahlian tampil">
+          <span class="ikon-keahlian">🐍</span>
+          <div class="nama-keahlian">Python</div>
+          <div class="deskripsi-keahlian">Bahasa serbaguna untuk otomasi, analisis data, AI/ML, dan pengembangan backend.</div>
+        </div>
+        <div class="kartu-keahlian tampil">
+          <span class="ikon-keahlian">⚡</span>
+          <div class="nama-keahlian">JavaScript</div>
+          <div class="deskripsi-keahlian">Bahasa utama web modern untuk membangun antarmuka interaktif dan aplikasi full-stack.</div>
+        </div>
+        <div class="kartu-keahlian tampil">
+          <span class="ikon-keahlian">🌐</span>
+          <div class="nama-keahlian">HTML & CSS</div>
+          <div class="deskripsi-keahlian">Fondasi pembangunan web — markup semantik dan styling responsif yang estetis.</div>
+        </div>
+        <div class="kartu-keahlian tampil">
+          <span class="ikon-keahlian">☕</span>
+          <div class="nama-keahlian">Java</div>
+          <div class="deskripsi-keahlian">Bahasa berorientasi objek yang kuat untuk aplikasi desktop, backend, dan sistem enterprise.</div>
+        </div>
+        <div class="kartu-keahlian tampil">
+          <span class="ikon-keahlian">⚙️</span>
+          <div class="nama-keahlian">C / C++</div>
+          <div class="deskripsi-keahlian">Bahasa tingkat rendah untuk pemrograman mikrokontroler, embedded system, dan robotika.</div>
+        </div>
+        <div class="kartu-keahlian tampil">
+          <span class="ikon-keahlian">🐘</span>
+          <div class="nama-keahlian">PHP</div>
+          <div class="deskripsi-keahlian">Bahasa server-side populer untuk membangun aplikasi web dinamis dan sistem manajemen konten.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="portofolio">
+    <div class="container">
+
+      <div class="portofolio-header tampil">
+        <div class="label-seksi">✦ Karya Saya</div>
+        <h2 class="judul-seksi">Proyek Unggulan</h2>
+        <p class="subjudul-seksi">
+          Pilihan proyek nyata yang menampilkan keluasan dan kedalaman saya sebagai seorang developer.
+        </p>
+      </div>
+
+      <div class="grid-portofolio">
+
+        <!-- Proyek 1: EggSort Pro -->
+        <div class="kartu-proyek tampil">
+          <div class="gambar-proyek" style="padding:0;overflow:hidden;">
+            <img src="proyek-eggsort.png" alt="EggSort Pro" style="width:100%;height:100%;object-fit:cover;">
+            <div class="kategori-proyek">IoT · Quality Control</div>
+          </div>
+          <div class="isi-proyek">
+            <div class="judul-proyek">EggSort Pro — Sortir Kualitas Telur</div>
+            <div class="deskripsi-proyek">Sistem monitoring kualitas telur berbasis IoT secara real-time. Menampilkan status telur baik/busuk dari data sensor, lengkap dengan dasbor live dan histori pengukuran.</div>
+            <div class="tumpukan-teknologi">
+              <span class="lencana-teknologi">IoT</span>
+              <span class="lencana-teknologi ungu">Dashboard</span>
+              <span class="lencana-teknologi hijau">Sensor</span>
+              <span class="lencana-teknologi">Real-time</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 2: SMART-ANTHRO -->
+        <div class="kartu-proyek tampil">
+          <div class="gambar-proyek" style="padding:0;overflow:hidden;">
+            <img src="proyek-smartanthro.jpg" alt="SMART-ANTHRO" style="width:100%;height:100%;object-fit:cover;">
+            <div class="kategori-proyek">AIoT · Kesehatan</div>
+          </div>
+          <div class="isi-proyek">
+            <div class="judul-proyek">SMART-ANTHRO — Deteksi Stunting</div>
+            <div class="deskripsi-proyek">Sistem deteksi stunting balita berbasis AIoT untuk Posyandu. Mengukur berat dan tinggi badan secara otomatis, lalu menganalisis status gizi dengan rekomendasi berbasis AI.</div>
+            <div class="tumpukan-teknologi">
+              <span class="lencana-teknologi">AIoT</span>
+              <span class="lencana-teknologi ungu">Edge AI</span>
+              <span class="lencana-teknologi hijau">Posyandu</span>
+              <span class="lencana-teknologi">Sensor</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 3: Desain 3D CAD -->
+        <div class="kartu-proyek tampil">
+          <div class="gambar-proyek" style="padding:0;overflow:hidden;">
+            <img src="proyek-laptop.jpg" alt="Desain 3D CAD" style="width:100%;height:100%;object-fit:cover;">
+            <div class="kategori-proyek">Desain · Hardware</div>
+          </div>
+          <div class="isi-proyek">
+            <div class="judul-proyek">Desain Enclosure 3D — CAD Modelling</div>
+            <div class="deskripsi-proyek">Perancangan casing/enclosure perangkat keras menggunakan software CAD 3D. Meliputi desain mekanik untuk prototipe sistem IoT agar siap produksi dan estetis.</div>
+            <div class="tumpukan-teknologi">
+              <span class="lencana-teknologi">CAD</span>
+              <span class="lencana-teknologi ungu">3D Modelling</span>
+              <span class="lencana-teknologi hijau">Prototyping</span>
+              <span class="lencana-teknologi">Hardware</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 4: Drone ArduPilot -->
+        <div class="kartu-proyek tampil">
+          <div class="gambar-proyek" style="padding:0;overflow:hidden;">
+            <img src="proyek-drone.png" alt="Drone ArduPilot" style="width:100%;height:100%;object-fit:cover;">
+            <div class="kategori-proyek">Drone · Navigasi</div>
+          </div>
+          <div class="isi-proyek">
+            <div class="judul-proyek">UAV Navigation — ArduPilot System</div>
+            <div class="deskripsi-proyek">Sistem navigasi dan kendali drone otonom menggunakan ArduPilot & Mission Planner. Fitur guided mode, GPS tracking, telemetri real-time, dan perencanaan jalur penerbangan otomatis.</div>
+            <div class="tumpukan-teknologi">
+              <span class="lencana-teknologi">ArduPilot</span>
+              <span class="lencana-teknologi ungu">GPS</span>
+              <span class="lencana-teknologi hijau">Telemetri</span>
+              <span class="lencana-teknologi">UAV</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 5: Robot Sumo Fusion 360 -->
+        <div class="kartu-proyek tampil">
+          <div class="gambar-proyek" style="padding:0;overflow:hidden;">
+            <img src="proyek-robotsumo.jpg" alt="Robot Sumo" style="width:100%;height:100%;object-fit:cover;">
+            <div class="kategori-proyek">Robotika · CAD 3D</div>
+          </div>
+          <div class="isi-proyek">
+            <div class="judul-proyek">Robot Sumo — Desain Fusion 360</div>
+            <div class="deskripsi-proyek">Perancangan mekanik robot sumo otomatis menggunakan Autodesk Fusion 360. Meliputi desain chassis, penempatan motor, sensor, dan sistem elektronik dalam satu assembly 3D yang presisi.</div>
+            <div class="tumpukan-teknologi">
+              <span class="lencana-teknologi">Fusion 360</span>
+              <span class="lencana-teknologi ungu">Robotika</span>
+              <span class="lencana-teknologi hijau">3D Assembly</span>
+              <span class="lencana-teknologi">Mekatronika</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 6: MediSync App -->
+        <div class="kartu-proyek tampil">
+          <div class="gambar-proyek" style="padding:0;overflow:hidden;">
+            <img src="proyek-medisync.jpg" alt="MediSync" style="width:100%;height:100%;object-fit:cover;">
+            <div class="kategori-proyek">UI/UX · Kesehatan</div>
+          </div>
+          <div class="isi-proyek">
+            <div class="judul-proyek">MediSync — Aplikasi Konsultasi Dokter</div>
+            <div class="deskripsi-proyek">Desain UI/UX aplikasi mobile kesehatan untuk konsultasi dokter online & offline. Fitur pencarian dokter spesialis, pembuatan janji, layanan hasil lab, dan rekomendasi dokter personal.</div>
+            <div class="tumpukan-teknologi">
+              <span class="lencana-teknologi">Figma</span>
+              <span class="lencana-teknologi ungu">UI/UX</span>
+              <span class="lencana-teknologi hijau">Mobile App</span>
+              <span class="lencana-teknologi">Prototyping</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <div class="container">
+      <div class="kontak-bungkus">
+
+        <div class="tampil">
+          <div class="label-seksi" style="margin: 0 auto 18px; display: table;">✦ Hubungi Saya</div>
+          <h2 class="judul-seksi">Mari Bekerja Sama</h2>
+          <p class="subjudul-seksi">
+            Punya proyek dalam pikiran atau sekadar ingin menyapa? Isi formulir di bawah
+            dan saya akan membalas dalam 24 jam.
+          </p>
+        </div>
+
+        <div class="formulir-kontak tampil">
+          <div class="baris-formulir">
+            <div class="grup-formulir">
+              <label>Nama Lengkap</label>
+              <input type="text" placeholder="Budi Santoso">
+            </div>
+            <div class="grup-formulir">
+              <label>Alamat Email</label>
+              <input type="email" placeholder="budi@contoh.com">
+            </div>
+          </div>
+          <div class="grup-formulir">
+            <label>Subjek</label>
+            <input type="text" placeholder="Pertanyaan proyek / Kolaborasi">
+          </div>
+          <div class="grup-formulir">
+            <label>Pesan</label>
+            <textarea placeholder="Ceritakan tentang proyek Anda, jadwal, dan anggaran..."></textarea>
+          </div>
+          <button class="tombol-utama tombol-kirim" id="tombolKirim">
+            <span>✉️</span> Kirim Pesan
+          </button>
+        </div>
+
+        <div class="tautan-sosial tampil">
+          <a href="https://Email//aftarzky@gmail.com" class="tautan-media">
+            <span class="ikon-sosial">📧</span> Email
+          </a>
+          <a href="https://wa.me/6282161200081" class="tautan-media" target="_blank">
+            <span class="ikon-sosial">💬</span> WhatsApp
+          </a>
+          <a href="https://www.linkedin.com/in/rezky-afta-syabi-963410310?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="tautan-media" target="_blank">
+            <span class="ikon-sosial">💼</span> LinkedIn
+          </a>
+          <a href="https://github.com//aftasyabi07" class="tautan-media" target="_blank">
+            <span class="ikon-sosial">🐙</span> GitHub
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="footer-hak-cipta">
+      © 2025 <span>Rezky afta syabi</span>. Semua hak dilindungi.
+    </div>
+    <div class="footer-tautan">
+      <a href="#">Kebijakan Privasi</a>
+      <a href="#">Syarat Penggunaan</a>
+      <a href="#">Peta Situs</a>
+    </div>
+  </footer>
+
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    // --- Hamburger Menu ---
+    const hamburger   = document.getElementById('hamburger');
+    const navOverlay  = document.getElementById('navOverlay');
+
+    hamburger.addEventListener('click', () => {
+      navOverlay.classList.toggle('buka');
+    });
+
+    function tutupNav() {
+      navOverlay.classList.remove('buka');
+    }
+
+    const elemen = document.querySelectorAll('.tampil');
+
+    const pengamat = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add('terlihat');
+          }, i * 80);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    elemen.forEach(el => pengamat.observe(el));
+
+    const seksi    = document.querySelectorAll('section[id]');
+    const tautanNav = document.querySelectorAll('.nav-tautan a');
+
+    window.addEventListener('scroll', () => {
+      let aktif = '';
+      seksi.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 100) aktif = s.id;
+      });
+      tautanNav.forEach(a => {
+        a.style.color = (a.getAttribute('href') === '#' + aktif)
+          ? 'var(--aksen-1)'
+          : '';
+      });
+    });
+
+    document.getElementById('tombolKirim').addEventListener('click', function (e) {
+      e.preventDefault();
+      this.innerHTML = '✅ Pesan Terkirim!';
+      this.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
+      setTimeout(() => {
+    this.innerHTML = '<span>✉️</span> Kirim Pesan';
+        this.style.background = '';
+      }, 3000);
+    });
+  </script>
+
+</body>
+</html>
